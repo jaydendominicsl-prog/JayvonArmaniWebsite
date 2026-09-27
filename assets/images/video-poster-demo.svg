@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Future motion poster concept</title>
+  <desc id="desc">A placeholder poster for an upcoming motion study with gold and charcoal styling.</desc>
+  <defs>
+    <linearGradient id="g" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0b"/>
+      <stop offset="55%" stop-color="#17181a"/>
+      <stop offset="100%" stop-color="#121314"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <rect x="70" y="70" width="1140" height="580" fill="none" stroke="#d6d7d9" stroke-opacity="0.2"/>
+  <circle cx="450" cy="255" r="110" fill="none" stroke="#d1b577" stroke-width="3" opacity="0.65"/>
+  <circle cx="450" cy="255" r="64" fill="none" stroke="#f0efeb" stroke-width="2" opacity="0.8"/>
+  <path d="M910 260l-112 80 112 80V260z" fill="#d1b577"/>
+  <text x="92" y="524" fill="#f0efeb" font-family="Georgia,serif" font-size="88" letter-spacing="-2">Motion</text>
+  <text x="92" y="596" fill="#d1b577" font-family="Arial,sans-serif" font-size="22" letter-spacing="10">COMING SOON</text>
+  <text x="92" y="650" fill="#b4b5b7" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">CAMPAIGN / AI MOTION / SOCIAL CUTDOWN</text>
+</svg>

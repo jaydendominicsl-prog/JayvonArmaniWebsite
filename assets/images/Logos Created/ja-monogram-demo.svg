@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">JA monogram demo concept</title>
+  <desc id="desc">A luxury monogram designed in black, silver, and champagne gold.</desc>
+  <rect width="1200" height="900" fill="#121314"/>
+  <rect x="58" y="58" width="1084" height="784" fill="none" stroke="#d6d7d9" stroke-opacity="0.22"/>
+  <circle cx="600" cy="408" r="230" fill="none" stroke="#d6d7d9" stroke-opacity="0.28"/>
+  <circle cx="600" cy="408" r="212" fill="none" stroke="#d1b577" stroke-opacity="0.6"/>
+  <g fill="none" stroke="#f0efeb" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M540 275v170c0 65-30 101-83 101-36 0-65-13-83-41"/>
+    <path d="M657 575l104-296 103 296m-162-85h125"/>
+  </g>
+  <path d="M600 145v34m0 457v34M145 408h34m859 0h34" stroke="#d1b577" stroke-width="2" opacity="0.8"/>
+  <text x="600" y="720" fill="#f0efeb" font-family="Georgia,serif" font-size="28" letter-spacing="8" text-anchor="middle">JAYVON ARMANI</text>
+  <text x="600" y="758" fill="#b4b5b7" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">SELF-INITIATED IDENTITY CONCEPT</text>
+</svg>
