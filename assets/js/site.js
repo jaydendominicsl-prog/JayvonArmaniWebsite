@@ -496,6 +496,11 @@
   };
 
   const viewer = createViewer();
+  document.addEventListener('portfolio:image-viewer-open', (event) => {
+    const detail = event.detail;
+    if (!detail?.item || !detail.opener) return;
+    viewer.open([normalizeItem(detail.item)], 0, detail.opener);
+  });
 
   const buildMediaButton = (item, collection, index) => {
     const isVideo = item.format === 'video' && Boolean(item.src);
