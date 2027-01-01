@@ -1,0 +1,89 @@
+{
+	"stores": [
+		{
+			"id": "arqora",
+			"name": "ARQORA",
+			"owner": "jaydenxxl",
+			"role": "Jayvon Armani’s main store",
+			"description": "The main Jayvon Armani store on Second Life Marketplace. Browse the current collection and discover new releases.",
+			"logo": "assets/images/Shop Logos/logo-1.png",
+			"url": "https://marketplace.secondlife.com/stores/240675",
+			"featured": true
+		},
+		{
+			"id": "obscura",
+			"name": "Obscura",
+			"owner": "SamiraRegaldo",
+			"role": "Affiliated store",
+			"description": "A store featured as part of Jayvon Armani’s curated Second Life marketplace directory.",
+			"logo": "assets/images/Shop Logos/logo-2(1).png",
+			"url": "https://marketplace.secondlife.com/stores/254452",
+			"featured": false
+		},
+		{
+			"id": "elanique",
+			"name": "ELANIQUE",
+			"owner": "sksLife",
+			"role": "Affiliated store",
+			"description": "A store featured as part of Jayvon Armani’s curated Second Life marketplace directory.",
+			"logo": "assets/images/Shop Logos/logo-3(1).png",
+			"url": "https://marketplace.secondlife.com/stores/228882",
+			"featured": false
+		},
+		{
+			"id": "avyra",
+			"name": "AVYRA",
+			"owner": "BlackAceVortex",
+			"role": "Affiliated store",
+			"description": "A store featured as part of Jayvon Armani’s curated Second Life marketplace directory.",
+			"logo": "assets/images/Shop Logos/logo-4(1).png",
+			"url": "https://marketplace.secondlife.com/stores/270410",
+			"featured": false
+		},
+		{
+			"id": "nexora-labs",
+			"name": "Nexora Labs",
+			"owner": "alessiaarmani",
+			"role": "Affiliated store",
+			"description": "A store featured as part of Jayvon Armani’s curated Second Life marketplace directory.",
+			"logo": "assets/images/Shop Logos/logo-5.png",
+			"url": "https://marketplace.secondlife.com/stores/274538",
+			"featured": false
+		}
+	],
+	"products": [
+		{
+			"id": "luxury-female-bust-decor",
+			"storeId": "arqora",
+			"name": "Luxury Female Bust Decor",
+			"category": "Interior decor",
+			"description": "A sculptural accent piece for refined interiors and display spaces in Second Life.",
+			"features": ["Decorative bust sculpture", "Designed for Second Life interiors", "ARQORA collection"],
+			"image": "assets/images/Products/Arqora Product/Luxury Female Bust Decor .jpg",
+			"alt": "Luxury female bust sculpture by ARQORA, shown as an interior decor piece.",
+			"marketplaceUrl": "https://marketplace.secondlife.com/p/ARQORA-Lux-Decor-Female-Bust/28964427"
+		},
+		{
+			"id": "decor-male-sex-toy",
+			"storeId": "arqora",
+			"name": "Decor Male Sex Toy",
+			"category": "Adult decor",
+			"description": "A unique 2-in-1 decorative male sculpture and interactive adult product for Second Life.",
+			"features": ["Decorative male sculpture", "Approximately 7 texture variations", "5 adult animations", "Compatible with male and female avatars", "Designed for Second Life"],
+			"image": "assets/images/Products/Arqora Product/Decor Male Sex Toy.jpg",
+			"alt": "Glossy black male sculpture by ARQORA, presented as a decorative display piece with the sensitive area discreetly concealed.",
+			"marketplaceUrl": "https://marketplace.secondlife.com/p/ARQORA-Decor-Male-Sex-Toy/28965107"
+		},
+		{
+			"id": "decor-male-torso-sex-toy",
+			"storeId": "arqora",
+			"name": "Decor Male Torso Sex Toy",
+			"category": "Adult decor",
+			"description": "A luxury 2-in-1 decorative male torso sculpture and interactive adult piece for Second Life, hidden in plain sight with 20 interactive PBR statue textures, 4 realistic male skin textures, 6 interchangeable styles, and 12 adult animations (4 standing and 8 laying/floor poses). Copy / No Modify / No Transfer (399 L$; no refunds).",
+			"features": ["2-in-1 luxury decor statue and interactive adult toy", "20 interactive PBR statue textures + 4 male skin textures", "6 interchangeable styles", "12 adult animations (4 standing, 8 laying/floor)", "No Modify / Copy / No Transfer unpacker for Second Life"],
+			"image": "assets/images/Products/Arqora Product/MaleTorso.png",
+			"alt": "Glossy black male torso sculpture by ARQORA, presented as a luxury Second Life decorative display piece with the sensitive area discreetly concealed.",
+			"marketplaceUrl": "https://marketplace.secondlife.com/p/ARQORA-Male-Torso-SexToy/29101377"
+		}
+	]
+}
